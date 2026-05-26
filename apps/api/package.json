@@ -1,0 +1,12 @@
+{
+  "name": "@lumen/api",
+  "version": "0.0.0",
+  "private": true,
+  "description": "LUMEN API — Hono on Cloudflare Workers. Scaffold pending Pass 4+.",
+  "scripts": {
+    "dev": "echo 'api: scaffold pending — see ROADMAP'",
+    "build": "echo 'api: scaffold pending'",
+    "lint": "echo 'api: scaffold pending'",
+    "typecheck": "echo 'api: scaffold pending'"
+  }
+}

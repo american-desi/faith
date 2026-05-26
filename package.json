@@ -1,0 +1,32 @@
+{
+  "name": "lumen",
+  "version": "0.0.0",
+  "private": true,
+  "description": "LUMEN — the operating system for the global Catholic Church. Three-layer platform: Faithful (consumer), Parish (priest/staff), Diocese (bishop/chancery).",
+  "packageManager": "pnpm@11.2.2",
+  "engines": {
+    "node": ">=22",
+    "pnpm": ">=11"
+  },
+  "scripts": {
+    "build": "turbo run build",
+    "dev": "turbo run dev",
+    "dev:faithful": "turbo run dev --filter=@lumen/faithful",
+    "dev:parish": "turbo run dev --filter=@lumen/parish",
+    "dev:diocese": "turbo run dev --filter=@lumen/diocese",
+    "dev:api": "turbo run dev --filter=@lumen/api",
+    "lint": "turbo run lint",
+    "typecheck": "turbo run typecheck",
+    "test": "turbo run test",
+    "format": "prettier --write \"**/*.{ts,tsx,md,json}\""
+  },
+  "devDependencies": {
+    "prettier": "^3.3.3",
+    "turbo": "^2.5.0",
+    "typescript": "^5.6.3"
+  },
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ]
+}

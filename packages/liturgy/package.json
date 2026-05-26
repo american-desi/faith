@@ -1,0 +1,18 @@
+{
+  "name": "@lumen/liturgy",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Liturgical calendar engine. Computus, seasons, ranks, color, transferred feasts, universal + proper calendars.",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "lint": "echo 'liturgy: lint stub'",
+    "typecheck": "tsc --noEmit",
+    "test": "echo 'liturgy: no tests yet'"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.3"
+  }
+}

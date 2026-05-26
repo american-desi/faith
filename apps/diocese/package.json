@@ -1,0 +1,12 @@
+{
+  "name": "@lumen/diocese",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Lumen / Diocese — bishop + chancery dashboard. Scaffold pending Pass 4+. See docs/MASTER_PROMPT.md §3c.",
+  "scripts": {
+    "dev": "echo 'diocese: scaffold pending — see ROADMAP'",
+    "build": "echo 'diocese: scaffold pending'",
+    "lint": "echo 'diocese: scaffold pending'",
+    "typecheck": "echo 'diocese: scaffold pending'"
+  }
+}

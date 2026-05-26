@@ -1,0 +1,13 @@
+{
+  "name": "@lumen/auth",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Auth helpers. Anonymous-first for Threshold (no login wall in front of seekers). Clerk or Auth.js downstream.",
+  "type": "module",
+  "exports": { ".": "./src/index.ts" },
+  "scripts": {
+    "lint": "echo 'auth: lint stub'",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": { "typescript": "^5.6.3" }
+}

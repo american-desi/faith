@@ -1,0 +1,12 @@
+{
+  "name": "@lumen/parish",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Lumen / Parish — priest + staff co-pilot. Scaffold pending Pass 4+. See docs/MASTER_PROMPT.md §3b.",
+  "scripts": {
+    "dev": "echo 'parish: scaffold pending — see ROADMAP'",
+    "build": "echo 'parish: scaffold pending'",
+    "lint": "echo 'parish: scaffold pending'",
+    "typecheck": "echo 'parish: scaffold pending'"
+  }
+}

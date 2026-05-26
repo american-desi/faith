@@ -1,0 +1,60 @@
+{
+  "app": {
+    "name": "Lumen",
+    "tagline": "Light of the nations"
+  },
+  "nav": {
+    "now": "Now",
+    "pray": "Pray",
+    "massFinder": "Mass",
+    "learn": "Learn",
+    "serve": "Serve",
+    "threshold": "Questions",
+    "settings": "Settings"
+  },
+  "now": {
+    "greetingMorning": "Good morning",
+    "greetingAfternoon": "Good afternoon",
+    "greetingEvening": "Good evening",
+    "greetingNight": "Peace tonight",
+    "today": "Today is",
+    "liturgicalSubtitle": "{season} · cycle {sunday}/{weekday}",
+    "promptsTitle": "What's next",
+    "talkToHuman": "Talk to a person",
+    "demoMode": "Demo time",
+    "demoActive": "Showing {scenario}",
+    "demoReset": "Return to now"
+  },
+  "prompts": {
+    "massNearby": {
+      "headline": "Mass at {parish}, {time}",
+      "subline": "{distance} away · in {language} · {note}",
+      "cta": "Get directions"
+    },
+    "confessionToday": {
+      "headline": "Confession at {parish}, {window}",
+      "subline": "Three parishes within {radius}. Want a five-minute examination before you go?",
+      "ctaPrimary": "Open examination",
+      "ctaSecondary": "See all times"
+    },
+    "todayReading": {
+      "headline": "Today's reading: {reference}",
+      "subline": "A 90-second reflection — {teaser}",
+      "cta": "Open reading"
+    },
+    "tenebrae": {
+      "headline": "Tenebrae at {parish}, {time}",
+      "subline": "{distance} away. The reading is {reference} — a 90-second reflection is ready.",
+      "cta": "Walk through it"
+    }
+  },
+  "threshold": {
+    "title": "Honest questions",
+    "subtitle": "Three things people ask. Sourced answers. No login. You're welcome to keep walking."
+  },
+  "common": {
+    "loading": "…",
+    "minutesWalk": "{minutes} min walk",
+    "minutesDrive": "{minutes} min drive"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "app": {
+    "name": "Lumen",
+    "tagline": "Luz de las naciones"
+  },
+  "nav": {
+    "now": "Ahora",
+    "pray": "Orar",
+    "massFinder": "Misa",
+    "learn": "Aprender",
+    "serve": "Servir",
+    "threshold": "Preguntas",
+    "settings": "Ajustes"
+  },
+  "now": {
+    "greetingMorning": "Buenos días",
+    "greetingAfternoon": "Buenas tardes",
+    "greetingEvening": "Buenas tardes",
+    "greetingNight": "Paz esta noche",
+    "today": "Hoy es",
+    "liturgicalSubtitle": "{season} · ciclo {sunday}/{weekday}",
+    "promptsTitle": "Lo siguiente",
+    "talkToHuman": "Hablar con una persona",
+    "demoMode": "Tiempo de demostración",
+    "demoActive": "Mostrando {scenario}",
+    "demoReset": "Volver al presente"
+  },
+  "prompts": {
+    "massNearby": {
+      "headline": "Misa en {parish}, {time}",
+      "subline": "A {distance} · en {language} · {note}",
+      "cta": "Indicaciones"
+    },
+    "confessionToday": {
+      "headline": "Confesión en {parish}, {window}",
+      "subline": "Tres parroquias en {radius}. ¿Quieres un examen de conciencia de cinco minutos antes?",
+      "ctaPrimary": "Abrir examen",
+      "ctaSecondary": "Ver todos los horarios"
+    },
+    "todayReading": {
+      "headline": "Lectura de hoy: {reference}",
+      "subline": "Una reflexión de 90 segundos — {teaser}",
+      "cta": "Abrir lectura"
+    },
+    "tenebrae": {
+      "headline": "Tinieblas en {parish}, {time}",
+      "subline": "A {distance}. La lectura es {reference} — la reflexión de 90 segundos está lista.",
+      "cta": "Caminar contigo"
+    }
+  },
+  "threshold": {
+    "title": "Preguntas honestas",
+    "subtitle": "Tres cosas que la gente pregunta. Respuestas con fuente. Sin registro. Eres libre de seguir caminando."
+  },
+  "common": {
+    "loading": "…",
+    "minutesWalk": "{minutes} min a pie",
+    "minutesDrive": "{minutes} min en coche"
+  }
+}
